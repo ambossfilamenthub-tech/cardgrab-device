@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "onepiece": {
   "total": 5112,
   "have": 4499,
@@ -14,21 +14,21 @@
   }
  },
  "pokemon": {
-  "total": 25315,
-  "have": 24338,
+  "total": 25443,
+  "have": 24466,
   "test": {
-   "n": 0,
-   "top1": 0,
-   "top5": 0,
-   "dTrueMed": null,
-   "dTrueMax": 0,
-   "dOtherMed": null,
-   "dOtherMin": null
+   "n": 4,
+   "top1": 2,
+   "top5": 4,
+   "dTrueMed": 20,
+   "dTrueMax": 20,
+   "dOtherMed": 22,
+   "dOtherMin": 12
   }
  },
  "yugioh": {
-  "total": 14881,
-  "have": 14904,
+  "total": 14883,
+  "have": 14906,
   "test": {
    "n": 0,
    "top1": 0,
