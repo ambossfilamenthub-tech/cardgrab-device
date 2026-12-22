@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "onepiece": {
   "total": 5112,
   "have": 4499,
@@ -30,13 +30,13 @@
   "total": 14907,
   "have": 14965,
   "test": {
-   "n": 1,
+   "n": 0,
    "top1": 0,
-   "top5": 1,
-   "dTrueMed": 18,
-   "dTrueMax": 18,
-   "dOtherMed": 18,
-   "dOtherMin": 18
+   "top5": 0,
+   "dTrueMed": null,
+   "dTrueMax": 0,
+   "dOtherMed": null,
+   "dOtherMin": null
   }
  }
 }
