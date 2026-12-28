@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "onepiece": {
   "total": 5112,
   "have": 4499,
@@ -27,16 +27,16 @@
   }
  },
  "yugioh": {
-  "total": 14932,
-  "have": 14996,
+  "total": 14936,
+  "have": 15000,
   "test": {
    "n": 1,
    "top1": 1,
    "top5": 1,
-   "dTrueMed": 14,
-   "dTrueMax": 14,
-   "dOtherMed": 34,
-   "dOtherMin": 34
+   "dTrueMed": 18,
+   "dTrueMax": 18,
+   "dOtherMed": 30,
+   "dOtherMin": 30
   }
  }
 }
